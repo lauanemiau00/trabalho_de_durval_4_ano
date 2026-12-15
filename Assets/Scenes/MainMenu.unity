@@ -216,6 +216,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -334,6 +335,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -743,7 +745,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -4.971985, y: -0.44909668}
+  m_AnchoredPosition: {x: -4.971924, y: -0.44909668}
   m_SizeDelta: {x: -1498.411, y: -843.6}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1874747193
@@ -841,7 +843,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Fuzzy Terror
+  m_text: 'o fantasminha '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a5654ba324e319246aa52ba9c9ed9831, type: 2}
   m_sharedMaterial: {fileID: -3206832931704014754, guid: a5654ba324e319246aa52ba9c9ed9831, type: 2}
@@ -879,6 +881,7 @@ MonoBehaviour:
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0

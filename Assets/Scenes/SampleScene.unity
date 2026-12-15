@@ -314,12 +314,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -109582767413384798, guid: 89b212f4df5abae49a0fa8ea62ea775e, type: 3}
+  m_Sprite: {fileID: 8581334417890846929, guid: 147190845ae113b4ca1f440cab87c097, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 1
+  m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 15.25, y: 24.650297}
+  m_Size: {x: 24.900002, y: 23.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -856,7 +856,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 279fc63badc4e1a49a48762e0488db48, type: 3}
+  m_Resource: {fileID: 8300000, guid: be7908865a2bbe9458cb0798ffcea8ae, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0.2
   m_Pitch: 1
@@ -968,7 +968,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: b867960967ac8dc468d85cd981798e7d, type: 3}
+  m_Resource: {fileID: 8300000, guid: 477775c779802f744839d3959ba10606, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0
   m_Pitch: 1
@@ -1563,7 +1563,7 @@ CapsuleCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_CompositeOperation: 1
+  m_CompositeOperation: 0
   m_CompositeOrder: 12
   m_Offset: {x: 0.14851189, y: 0.08513546}
   m_Size: {x: 12.5686, y: 15.943369}
@@ -1580,8 +1580,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30480f6736de7c44b8c4e1c04b7833d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 8
-  jumpForce: 25
+  moveSpeed: 13
+  jumpForce: 30
   groundCheck: {fileID: 108459093}
   groundCheckRadius: 0.2
   groundLayer:
@@ -2305,7 +2305,11 @@ MonoBehaviour:
         m_SelectedSource:
           rid: -2
         m_Provider2DCache:
-          rid: -2
+          rid: 4445345637347622915
+    - rid: 4445345637347622915
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0
