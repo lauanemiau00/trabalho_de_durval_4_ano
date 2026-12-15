@@ -32,7 +32,8 @@ public class MusicManager : MonoBehaviour
     public void AtivarBossLayer()
     {
         Debug.Log("Boss layer ativada");
-        bossLayerMusic.volume = 0.3f;
+        bossLayerMusic.volume = 0.5f;
+        baseMusic.volume = 0f;
     }
 
     public void DesativarBossLayer()

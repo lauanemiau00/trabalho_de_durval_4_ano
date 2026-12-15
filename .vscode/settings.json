@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "FuzzyTerror.slnx"
+    "dotnet.defaultSolution": "trabalho_de_durval_4_ano.slnx"
 }
